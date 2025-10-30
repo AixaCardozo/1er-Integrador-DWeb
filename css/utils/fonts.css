@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Explora&family=M+PLUS+1:wght@100..900&display=swap");
+:root {
+  --font-cinzel: "Cinzel", serif;
+  --font-explora: "Explora", sans-serif;
+  --font-plus: "M PLUS 1", sans-serif;
+}
+
+* {
+  font-family: var(--font-plus);
+}
+
+h1 {
+  font-family: var(--font-cinzel);
+}
+
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-explora);
+}

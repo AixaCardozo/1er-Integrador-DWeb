@@ -1,0 +1,119 @@
+#tattoos {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  gap: 2rem;
+  padding: 1rem;
+}
+#tattoos ul {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: calc(100% - 2rem);
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+}
+#tattoos ul li {
+  width: 100%;
+  max-width: calc(100% / 3 - 1rem);
+  border: 0.025rem solid transparent;
+  padding: 1rem;
+  transition: all 0.3s ease-in-out;
+}
+#tattoos h2 {
+  font-size: 5rem;
+  color: var(--secundary-color);
+  text-shadow: 0 0 1rem var(--secundary-light);
+}
+#tattoos ul li h3 {
+  font-size: 2rem;
+  color: var(--light);
+  text-shadow: 0 0 1rem var(--secundary-color);
+  letter-spacing: 0.15rem;
+  margin-top: 1rem;
+}
+#tattoos ul li:hover {
+  border-color: var(--light);
+  box-shadow: 5px 5px 20px var(--primary-dark-transparent);
+}
+
+/* Responsive para móvil */
+
+@media (max-width: 768px) {
+  #tattoos ul {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  #tattoos ul li p {
+    display: none;
+  }
+
+  #tattoos ul li {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1rem;
+    padding: 0;
+    max-width: 100%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #tattoos ul li img {
+    border-radius: 1rem;
+    transition: transform 0.4s ease;
+  }
+
+  #tattoos ul li h3 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.9);
+    margin: 0;
+    padding: 1rem;
+    font-size: 1.8rem;
+    color: var(--light);
+    text-shadow: 0 0 1rem var(--secundary-color);
+    letter-spacing: 0.1rem;
+    opacity: 0;
+    transition: all 0.4s ease;
+    z-index: 2;
+    text-align: center;
+    width: 80%;
+  }
+
+  #tattoos ul li::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(6px);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    border-radius: 1rem;
+    z-index: 1;
+  }
+
+  #tattoos ul li:hover img {
+    transform: scale(1.05);
+  }
+
+  #tattoos ul li:hover::after {
+    opacity: 1;
+  }
+
+  #tattoos ul li:hover h3 {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+
+  #tattoos header h2 {
+    font-size: 3rem;
+    text-align: center;
+  }
+}

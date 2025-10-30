@@ -1,0 +1,14 @@
+:root {
+  --primary-color: rgb(156, 39, 176);
+  --primary-light: rgb(224, 64, 251);
+  --primary-dark: rgb(106, 27, 154);
+  --primary-dark-transparent: rgba(106, 27, 154, 0.3);
+  --secundary-color: rgb(233, 30, 99);
+  --secundary-light: rgb(255, 64, 129);
+  --secundary-dark: rgb(173, 20, 87);
+  --light: #fafafa;
+  --dark: #212121;
+  --grey-black: #3b3c4a;
+  --grey-light: #4a4b5c;
+  --grey-color: #2a2b38;
+}
